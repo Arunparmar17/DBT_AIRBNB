@@ -1,0 +1,5 @@
+packages:
+  - package: dbt-labs/dbt_utils
+    version: 1.4.1  
+
+##python -c "import truststore; truststore.inject_into_ssl(); import sys; from dbt.cli.main import dbtRunner; r=dbtRunner().invoke(['deps']); sys.exit(0 if r.success else 1)"    

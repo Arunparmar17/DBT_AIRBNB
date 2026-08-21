@@ -1,0 +1,22 @@
+version: 2
+sources:
+  - name: airbnb
+    schema: raw
+    description: "This is the source data for Airbnb listings."
+    tables:
+      - name: listings
+        identifier: raw_listings
+        description: "This table contains information about Airbnb listings."
+      
+      - name: hosts
+        identifier: raw_hosts
+        description: "This table contains information about Airbnb hosts."
+
+      - name: reviews
+        identifier: raw_reviews
+        description: "This table contains reviews for Airbnb listings."
+        config:
+          loaded_at_field: date
+          freshness:
+            warn_after: {count: 1, period: hour}
+            #error_after: {count: 24, period: hour}

@@ -1,0 +1,11 @@
+snapshots:
+  - name: scd_raw_host
+    relation: source('airbnb', 'hosts')
+    config:
+      unique_key: ID
+      strategy: check
+      check_cols:
+        - NAME
+        - IS_SUPERHOST
+      hard_deletes: invalidate
+      
